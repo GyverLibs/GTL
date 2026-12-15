@@ -1,5 +1,5 @@
 #pragma once
-#include <Arduino.h>
+#include <stddef.h>
 
 #include "list_node.h"
 

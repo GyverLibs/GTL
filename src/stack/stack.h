@@ -1,4 +1,8 @@
 #pragma once
+#ifdef ARDUINO
+#include <Arduino.h>
+#endif
+
 #include "../array/array.h"
 
 namespace gtl {

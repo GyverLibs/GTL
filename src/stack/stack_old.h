@@ -335,7 +335,7 @@ class stack_ext {
     T* _buf = nullptr;
     size_t _len = 0;
     size_t _cap = 0;
-    uint16_t _oversize = 8;
+    uint8_t _oversize = 8;
 
     inline bool _fit(size_t size) {
         return (size <= _cap || reserve(size + _oversize)) && _buf;
@@ -352,7 +352,7 @@ class stack_ext {
     }
 
     // установить увеличение размера для уменьшения количества мелких реаллокаций. Умолч. 8
-    void setOversize(uint16_t oversize) {
+    void setOversize(uint8_t oversize) {
         _oversize = oversize;
     }
 };
